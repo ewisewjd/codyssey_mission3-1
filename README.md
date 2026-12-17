@@ -16,7 +16,7 @@ AWS에서 VPC 기반 네트워크를 직접 구성하고, EC2 인스턴스에 �
 
 ## 2. 아키텍처
 
-![AWS 아키텍처](docs/architecture.png)
+![AWS 아키텍처](docs/architecture_diagram.png)
 
 ### 네트워크 구성
 
